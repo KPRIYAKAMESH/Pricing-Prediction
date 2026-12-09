@@ -1,19 +1,4 @@
-Colab is now part of Google AI Plans. Get upgraded compute power and a suite of new AI tools all in one bundle.
-Copy of Sentiment Analysis.ipynb
-Copy of Sentiment Analysis.ipynb_
-Can we use Sentiment Analysis to Predict Stock Prices?
-Stocks (the price of a copy)
-Sentiment Analysis - Taking text and convering it into a numeric value to represent the feeling of the text.
-Stock Price / Sentiment Indicators
-Goal of this notebook:
 
-Learn how to pull historic stock prices with python.
-Explore stock prices and learn how to plot them.
-Learn how to pull historic tweet data about a specific stock.
-Run sentiment analysis on Moneycontrol news.
-See if there are any leading indicators of stock prices with sentiment. (probably not)
-
-[ ]
 !pip install yfinance -q
 !pip3 install snscrape
 Collecting snscrape
